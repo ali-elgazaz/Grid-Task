@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  margin: 50px 100px;
+  padding: 20px;
+}
+
+.container h2 {
+  margin-bottom: 50px;
+  font-weight: 700;
+  font-size: 48px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+
+  @media (max-width: 992px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.products .product {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 12px;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s;
+  width: calc(100% - 3 * 12px) / 4;
+}
+
+.products .product:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.products .product .product__badge {
+  position: absolute;
+  background-color: #dc3545;
+  color: #fff;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 6px;
+  top: 10px;
+  left: -10px;
+  transform: rotate(-45deg);
+}
+
+.products .product .productImg img {
+  border-radius: 6px;
+  width: 100%;
+  display: block;
+}
+
+.products .product .productInfo {
+  margin: 12px 0;
+}
+
+.products .product .productInfo h3 {
+  font-weight: 700;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.products .product .productInfo p {
+  font-weight: 700;
+  color: rgba(50, 50, 50, 0.59);
+  margin-bottom: 12px;
+}
+
+.products .product .productInfo h4 {
+  font-size: 22px;
+  font-weight: 700;
+  color: rgba(40, 167, 69, 1);
+}
+
+.products .product .productInfo h4 del {
+  color: rgba(220, 53, 69, 1);
+  margin-left: 12px;
+  font-size: 18px;
+}
+
+.products .product .productBtn {
+  display: flex;
+  justify-content: space-between;
+}
+
+.products .product .productBtn .btn1 {
+  padding: 13px 50px;
+  border: none;
+  font-size: 18px;
+  border-radius: 0 0 0 6px;
+  background-color: rgba(0, 123, 255, 1);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.products .product .productBtn div {
+  border: 2px solid rgba(0, 123, 255, 1);
+  border-radius: 0 0 6px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+}
+
+.products .product .productBtn .btn2 {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
